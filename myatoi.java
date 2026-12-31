@@ -1,3 +1,21 @@
+/*
+ * Problem Statement: String to Integer (atoi) (LeetCode 8)
+ *
+ * Implement the myAtoi(String s) function, which converts a string to a
+ * 32-bit signed integer.
+ *
+ * Algorithm:
+ * 1. Whitespace: Ignore any leading whitespace (' ').
+ * 2. Signedness: Determine the sign by checking if the next character is '-'
+ *    or '+' (assume positive if neither is present).
+ * 3. Conversion: Read digits until the next non-digit character or the end
+ *    of the string is reached, skipping leading zeros. If no digits are read,
+ *    return 0.
+ * 4. Rounding (Overflow): Clamp the integer to the 32-bit signed integer
+ *    range [-2^31, 2^31 - 1] (i.e., [Integer.MIN_VALUE, Integer.MAX_VALUE]).
+ *
+ * Return the final integer.
+ */
 import java.util.ArrayList;
 
 public class myatoi {

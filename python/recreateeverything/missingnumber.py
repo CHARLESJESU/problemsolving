@@ -7,4 +7,4 @@ class Solution:
             actual+=i
         return expected-actual
 s=Solution()
-print(s.answer([0,1,2,3,4]))
+print(s.answer([0,1,2,4]))

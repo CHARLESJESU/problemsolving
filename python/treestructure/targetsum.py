@@ -131,4 +131,6 @@ s.right.left.left = Solution(7)
 s.right.left.right = Solution(4)
 
 print(s.lca(s,5,4))
+print(s.binarytree(s))
 
+    

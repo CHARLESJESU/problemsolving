@@ -27,6 +27,8 @@ class Solution:
         right=self.dive_con_methond(array,mid+1,high)
         crosssidesum=answer(left,right)
         
+        return 
+        
     
 s=Solution()
 print(s.dive_con_methond([-5, -2, -8],0,3))

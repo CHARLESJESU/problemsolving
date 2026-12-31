@@ -8,3 +8,4 @@ class Solution(object):
         return result
 s=Solution()
 print(s.maxProfit([7,6,4,3,1]))
+ 

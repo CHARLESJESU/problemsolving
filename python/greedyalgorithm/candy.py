@@ -7,14 +7,13 @@
 
 def answer(a):
     templist=[1]*len(a)
-    intialele=a[0]
-    if a[0]>a[1]:
-        templist[0]+=1
     for i in range(1,len(a)):
-        if intialele<a[i]:
-            templist[i]=templist[i-1]+1
-        else:
-            templist[i-1]=templist[i]+1
-        intialele=a[i]
+        if a[i]>a[i-1]:
+            templist[i]=templist[i-1]+1 # 1,2,1
+
+    for i in range(len(a)-2,-1,-1):
+        if a[i+1]<a[i]:
+            templist[i]=max(templist[i], templist[i+1]+1)
+
     return sum(templist)
 print(answer([1,2,2]))

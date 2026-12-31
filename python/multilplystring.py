@@ -19,7 +19,7 @@ class Solution(object):
 
                 res[p2]=total_sum%10
                 res[p1]+=total_sum//10
-
+        print(res)
         ans=[]
         for digit in res:
             if  (len(ans) != 0 or digit != 0):
@@ -28,6 +28,6 @@ class Solution(object):
         return "".join(ans)
     
 s=Solution()
-print(s.multiply("123", "45"))  # Output: "56088"
+print(s.multiply("15", "3"))  # Output: "56088"
 
         
